@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>House Property Listing System</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+    <script
+        type="module"
+        src="./house-listing/js/index.js"
+    ></script>
+
+</head>
+
+<body>
+
+<h1>
+    HOUSE PROPERTY LISTING SYSTEM
+</h1>
+
+
+<!-- PROPERTY FORM -->
+
+<h2>Add Property</h2>
+
+<form>
+
+    <p>
+        <label for="property-name">Property Name</label><br>
+        <input
+            type="text"
+            id="property-name"
+            placeholder="Property Name"
+        >
+    </p>
+
+    <p>
+        <label for="location">Location</label><br>
+        <input
+            type="text"
+            id="location"
+            placeholder="Location"
+        >
+    </p>
+
+    <p>
+        <label for="property-type">Property Type</label><br>
+        <select id="property-type"></select>
+    </p>
+
+    <p>
+        <label for="bedrooms">Bedrooms</label><br>
+        <input
+            type="number"
+            id="bedrooms"
+            placeholder="Bedrooms"
+        >
+    </p>
+
+    <p>
+        <label for="bathrooms">Bathrooms</label><br>
+        <input
+            type="number"
+            id="bathrooms"
+            placeholder="Bathrooms"
+        >
+    </p>
+
+    <p>
+        <label for="floor-area">Floor Area (sqm)</label><br>
+        <input
+            type="number"
+            id="floor-area"
+            placeholder="Floor Area"
+        >
+    </p>
+
+    <p>
+        <label for="lot-area">Lot Area (sqm)</label><br>
+        <input
+            type="number"
+            id="lot-area"
+            placeholder="Lot Area"
+        >
+    </p>
+
+    <p>
+        <label for="price">Price</label><br>
+        <input
+            type="number"
+            id="price"
+            placeholder="Price"
+        >
+    </p>
+
+    <p>
+        <label for="status">Status</label><br>
+        <select id="status">
+
+            <option value="">Select Status</option>
+
+            <option value="Available">
+                Available
+            </option>
+
+            <option value="Reserved">
+                Reserved
+            </option>
+
+            <option value="Sold">
+                Sold
+            </option>
+
+        </select>
+    </p>
+
+    <p>
+        <button
+            type="button"
+            id="btn-submit"
+        >
+            Submit
+        </button>
+    </p>
+
+</form>
+
+
+<!-- MESSAGE -->
+
+<div id="message"></div>
+
+
+<!-- PROPERTY TABLE -->
+
+<h3>
+    Property Listings
+</h3>
+
+<div id="table-div"></div>
+
+</body>
+
+</html>
